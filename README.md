@@ -10,13 +10,13 @@
 
 以下为项目隔离测试副本中的实机截图，用于展示汉化效果；截图不代表所有剧情、分支或动态文本均已完成实机覆盖。
 
-![主菜单中文界面](docs/screenshots/main-menu.jpg)
+![主菜单中文界面](docs/screenshots/main-menu.png)
 
-![开场视频中文字幕](docs/screenshots/opening-subtitles.jpg)
+![开场视频中文字幕](docs/screenshots/opening-subtitles.png)
 
-![开场剧情旁白](docs/screenshots/opening-narration.jpg)
+![开场剧情旁白](docs/screenshots/opening-narration.png)
 
-![游戏场景](docs/screenshots/story-scene.jpg)
+![游戏场景](docs/screenshots/story-scene.png)
 
 ## 版本与兼容性
 
